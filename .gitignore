@@ -1,0 +1,12 @@
+.DS_Store
+*.log
+
+# Only the three reviewed public résumés belong in this repository.
+*.[pP][dD][fF]
+!/assets/resumes/resume-A-ai-product.pdf
+!/assets/resumes/resume-B-agent-infra.pdf
+!/assets/resumes/resume-C-research-eval.pdf
+*profile.json
+*私发*
+*private*
+.env*
